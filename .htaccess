@@ -1,4 +1,8 @@
 ErrorDocument 404 /
+
+# secrets: .env, .git and other dot paths are never served (except .well-known, for SSL certificates)
+RedirectMatch 404 /\.(?!well-known)
+
 RewriteEngine On
 RewriteBase /
 
