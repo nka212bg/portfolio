@@ -1,6 +1,6 @@
 <!-- HEADER MENU -->
 <header style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 3vmin">
-    <a href="/?t=<?= $i18n["selectedLanguage"] ?>" style="display: flex; align-items: center; gap: 10px">
+    <a href="/?lang=<?= $i18n["selectedLanguage"] ?>" style="display: flex; align-items: center; gap: 10px">
         <img src="/img/logo.svg" alt="logo" style="width: 42px; height: 42px">
         <span class="mobile-hide" style="font-size: 1.4rem; font-weight: 300; color: white"><?= $t['myName'] ?></span>
     </a>
@@ -11,7 +11,7 @@
         <a href="/CV_Nikolay_Atanasov.pdf" target="_blank" class="icon-link" style="color: white; font-size: 14px" title="CV">CV</a>
         <button type="button" class="icon-link" style="color: var(--secondary); font-size: 20px; background: none; padding: 0" @click="$refs.feedbackDialog.showModal()" aria-label="<?= $t['feedback'] ?>"><lib-iconify icon="tabler:message-circle" size="1.25em" color="currentColor"></lib-iconify></button>
         <?php foreach ($i18n["availableLanguages"] as $lang) if ($lang != $i18n["selectedLanguage"]): ?>
-            <a href="/?t=<?= $lang ?>" class="icon-link" style="display: grid; place-items: center; width: 30px; height: 30px; border-radius: 99px; background: white; color: black; font-size: 12px; text-transform: uppercase"><?= $lang ?></a>
+            <a href="/?lang=<?= $lang ?>" class="icon-link" style="display: grid; place-items: center; width: 30px; height: 30px; border-radius: 99px; background: white; color: black; font-size: 12px; text-transform: uppercase"><?= $lang ?></a>
         <?php endif ?>
     </nav>
 

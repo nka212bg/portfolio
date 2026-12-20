@@ -1,31 +1,19 @@
 <?php
-$availableLangs = ["en", "fr"]; // add "fr" back once langs/fr.php is translated
-// $selectedLang = $_GET['t'] ?? $_COOKIE['t'] ?? substr($_SERVER['HTTP_ACCEPT_LANGUAGE'], 0, 2) ?? 'en';
-$selectedLang = $_GET['t'] ?? $_COOKIE['t'] ?? 'en';
-
+// /locales.json is the lib's i18n file ($lib.t() in the browser), read here too so the page text is in the HTML.
+// The language: ?lang= or the lang cookie, like the lib; a key missing in a language falls back to "en", like $lib.t()
+$locales = json_decode(file_get_contents(__DIR__ . '/../../locales.json'), true);
+$availableLangs = array_keys($locales);
+$selectedLang = $_GET['lang'] ?? $_COOKIE['lang'] ?? 'en';
 
 $isLegal = in_array($selectedLang, $availableLangs);
 !$isLegal && ($selectedLang = 'en');
 
-
-if (!$isLegal || isset($_GET['t']) || !isset($_COOKIE['t'])) {
-    setcookie('t', $selectedLang, time() + (86400 * 30), "/"); // 86400 = 1 day
+if (!$isLegal || isset($_GET['lang']) || !isset($_COOKIE['lang'])) {
+    setcookie('lang', $selectedLang, time() + (86400 * 30), "/"); // 86400 = 1 day
 }
-
-
-$lang = require("langs/en.php");
-if ($selectedLang != "en") {
-    $tempLang = require("langs/{$selectedLang}.php");
-    $tempKeys = array_keys($tempLang);
-    foreach ($lang as $key => $value) {
-        !in_array($key, $tempKeys) && $tempLang[$key] = $value;
-    }
-    $lang = $tempLang;
-}
-
 
 return [
-    "language" => $lang,
+    "language" => array_replace_recursive($locales['en'], $locales[$selectedLang]),
     "availableLanguages" => $availableLangs,
     "selectedLanguage" => $selectedLang
 ];

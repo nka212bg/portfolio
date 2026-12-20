@@ -6,17 +6,14 @@ $pageTitle = ($meta_title ?? "$t[myName] – $t[jobTitle], $t[location]") . " | 
 $siteUrl = 'https://portfolio.metatronprime.com';
 $socialImg = "$siteUrl/" . ($meta_social_img ?? 'img/social.jpg');
 
-// SEO: one clean URL per language ("/" = en, "/?t=fr" = fr)
+// SEO: one clean URL per language ("/" = en, "/?lang=fr" = fr)
 $path = strtok($_SERVER['REQUEST_URI'], '?');
-$langUrl = fn($l) => $siteUrl . $path . ($l == 'en' ? '' : "?t=$l");
+$langUrl = fn($l) => $siteUrl . $path . ($l == 'en' ? '' : "?lang=$l");
 $canonical = $langUrl($i18n["selectedLanguage"]);
 
 // the portfolio: index.php renders the cards from these, AppStore() gets them for the filter and the viewer
-// an item's "fr": { "title", "description" } replaces its English text on the French page (missing ones stay English)
-$items = array_map(
-    fn($item) => array_diff_key(array_merge($item, $item[$i18n["selectedLanguage"]] ?? []), array_flip($i18n["availableLanguages"])),
-    json_decode(file_get_contents(__DIR__ . '/../items/items.json'), true)
-);
+// locales.json's en.items.<image name> (in page order), another language's items only replace their title / description
+$items = array_values($t['items']);
 $tags = json_decode(file_get_contents(__DIR__ . '/../items/common.json'), true)['tags'];
 
 // JSON-LD: projects = titled Dev items
@@ -129,7 +126,6 @@ $jsonLd = [
     <!-- the lib (docs in script/lib.d.ts) mounts petite-vue on <body v-scope='AppStore()' v-cloak> -->
     <script src="script/petite-vue.js" defer></script>
     <script src="script/lib.js" config='{"iconsPath": "/img/icons.json"}'></script>
-    <script src="script/main.js"></script>
     <script src="https://portfolio.metatronprime.com/__dev__/analitics/analitics.js" async></script>
     <script src="https://chat.oceandiv.com/chat-api/frame?id=1&dark&hue=205" async></script>
 
@@ -175,7 +171,7 @@ $jsonLd = [
                     const { data, error } = await $lib.request("model/userRequest?feedback", { email: email.value, text: message.value, website: website.value });
                     this.loading = false;
                     if (data !== "success") return alert(data || error);
-                    alert("<?= $t['feedbackSent'] ?>");
+                    alert($lib.t("feedbackSent"));
                     form.reset();
                     this.$refs.feedbackDialog.close();
                 },

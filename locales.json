@@ -1,0 +1,843 @@
+{
+    "en": {
+        "back": "Back",
+        "send": "Send",
+        "cancel": "Cancel",
+        "feedback": "Feedback",
+        "feedbackPopupText": "Write me something",
+        "feedbackSent": "Thanks, your message was sent!",
+        "email": "Email",
+        "text": "Text",
+        "save": "Save",
+        "filteredBy": "filtered by",
+        "myName": "Nik Atanasov",
+        "title": "Portfolio Website",
+        "jobTitle": "Full-stack Developer",
+        "location": "Montreal",
+        "description": "I build web apps, browser extensions and websites with Vue, Node.js, Electron and PHP, and design them too, from UI/UX to graphics and 3D.",
+        "meta_description": "Nik Atanasov, full-stack developer in Montreal (Vue, Node.js, Electron, PHP) with a background in UI/UX, graphic design and 3D. Web apps, designs and 3D work.",
+        "meta_keywords": "Nik Atanasov, full-stack developer, Montreal, Vue, Node.js, Electron, PHP, UI/UX, 3D, portfolio",
+        "items": {
+            "oceanchat": {
+                "title": "OceanChat",
+                "description": "OceanChat is a lightweight (~5 KB) live chat widget for websites: real people, no bots. Visitors log in with email, so conversations don&apos;t disappear, and one widget works across unlimited websites, with every chat labeled by its source site. It includes offline email alerts, desktop and phone notifications, voice typing, video calls with screen sharing, and custom themes and languages. It installs with one line of code on any site, including WordPress, Shopify and Wix.<br><br>You can try it right here, it&apos;s the chat on this page 😉<br><br><a href=\"https://chat.oceandiv.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/oceanchat.jpg",
+                "category": "Dev",
+                "tags": [
+                    "node",
+                    "html",
+                    "javascript",
+                    "css"
+                ]
+            },
+            "euroservice": {
+                "title": "Euro Service",
+                "description": "Euroservice.ca is a service website for a Montreal appliance repair company, presenting their installation, diagnostics, and maintenance services along with the brands they specialize in.<br><br><a href=\"https://euroservice.ca/en\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/euroservice.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "css",
+                    "php"
+                ]
+            },
+            "francizacion": {
+                "title": "Browser extension",
+                "description": "Francizacion is a browser extension for learning French from the pages you already read and the shows you already watch. Hover any word to highlight it, click it, and its translation opens right next to it, with a native voice to hear it pronounced. Hold Shift to translate the whole sentence. It works on Netflix and YouTube subtitles too, pausing the video and showing the translation above them. Every word you click is saved to your own dictionary in the side panel, next to a built-in list of the 1,600+ most used French words. Common words are translated instantly offline, with no account, ads or tracking. Works in Chrome, Edge and Firefox.",
+                "img": "/items/img/francizacion.jpg",
+                "category": "Dev",
+                "tags": [
+                    "javascript",
+                    "html",
+                    "css"
+                ]
+            },
+            "interlan-bg": {
+                "title": "Interlan",
+                "description": "Interlan is a regional fiber‑optic internet provider offering fast GPON connections. It lists several home internet plans and additional services like CCTV installation. The site also highlights its coverage area and contact options.<br><br><a href=\"https://interlan.bg/en\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/interlan-bg.jpg",
+                "category": "Dev",
+                "tags": [
+                    "php",
+                    "html",
+                    "javascript",
+                    "css"
+                ]
+            },
+            "morse": {
+                "title": "Morse app",
+                "description": "A lightweight utility for converting Morse code to text and text to Morse code. It has authentication, automatic alphabet detection, and end-to-end encryption for secure communication. The app also includes sound output customization to generate a distinctive radio transmission signature. With a clean, themeable neumorphic UI, it runs smoothly on any modern browser.<br><br><a href=\"https://portfolio.metatronprime.com/__dev__/morse\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/morse.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "css"
+                ]
+            },
+            "listbinder_app": {
+                "title": "ListBinder",
+                "description": "Affiliate marketing platform with an SEO-friendly page for every item. Open to all users, it allows you to create collections and add items with your affiliate product links. Visitors can comment on and rate items.<br><br><a href=\"https://listbinder.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/listbinder_app.jpg",
+                "category": "Dev",
+                "tags": [
+                    "nuxt",
+                    "node"
+                ]
+            },
+            "bookmarks_app": {
+                "title": "Buukmarks",
+                "description": "Sophisticated cloud-based platform for storing bookmarks and notes. Access your saved content from anywhere, and easily import bookmarks from your browser to the cloud. Enjoy rich metadata previews, automatic categorization, and tagging. A powerful search helps you find exactly what you need.<br><br><a href=\"https://dev.buukmarks.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bookmarks_app.jpg",
+                "category": "Dev",
+                "tags": [
+                    "nuxt",
+                    "node"
+                ]
+            },
+            "ordercontrol": {
+                "title": "Order Control",
+                "description": "I made a free ERP system that has multiple features for managing your business.<br><br>I saw how expensive these products are, so I made something absolutely free of charge. Core features include task management, storage that counts the items in it according to the current tasks and alerts you when items are out of stock, employee management with efficiency statistics and vacations, tool and machine inventory, and much more. There is a mobile app too.<br><br>You are welcome to use it <a href=\"https://ordercontrol.ca\" target=\"_blank\">here <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/ordercontrol.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "nuxt",
+                    "node"
+                ]
+            },
+            "innasJournals": {
+                "title": "Inna&apos;s Journals",
+                "description": "InnasJournals.com is an online shop offering planners, notebooks, and journals designed to help people organize their lives, track goals, and build positive habits.<br><br><a href=\"https://innasjournals.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/innasJournals.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "css",
+                    "vue"
+                ]
+            },
+            "pong": {
+                "title": "Pong game",
+                "description": "It&apos;s just a small time-waster game: you play with the mouse by moving it up and down on the black screen. <br><br><a href=\"https://nka212bg.github.io/pong-game-javascript\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/pong-game-javascript\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/pong.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "github"
+                ]
+            },
+            "2048_tumb": {
+                "title": "2048 game",
+                "description": "I made this game as a job interview assignment. If you are asking yourself, did I get the job... I didn&apos;t, but now I have this game that I am showing around. <br><br><a href=\"https://nka212bg.github.io/2048/demo\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/2048\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/2048_tumb.jpg",
+                "category": "Dev",
+                "tags": [
+                    "vue",
+                    "github"
+                ]
+            },
+            "blackjack_tumb": {
+                "title": "Blackjack game",
+                "description": "This game was a project assigned to me at school. It has stayed untouched since then.<br><br><a href=\"https://nka212bg.github.io/black-jack-Javascript-game\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/black-jack-Javascript-game\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><br>A fun fact is that I didn&apos;t know how to play Blackjack before that, now I am quite good. With a lot of practice, you start seeing the patterns 😂",
+                "img": "/items/img/blackjack_tumb.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "javascript",
+                    "github"
+                ]
+            },
+            "lorem3": {
+                "title": "lorem3.com",
+                "description": "A nonsense text generator that assembles real words into realistic text in several languages and alphabets. The website is <a href=\"https://lorem3.com\" target=\"_blank\">here <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/lorem3.jpg",
+                "category": "Dev",
+                "tags": [
+                    "html",
+                    "vue"
+                ]
+            },
+            "isr_tumb": {
+                "title": "ISR Transit Inc.",
+                "description": "Design and WordPress implementation of the <a href=\"https://isrtransit.com\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
+                "img": "/items/img/isr_tumb.jpg",
+                "category": "Dev",
+                "tags": [
+                    "wordpress",
+                    "xd"
+                ]
+            },
+            "tangente_tumb": {
+                "title": "Tangente.io",
+                "description": "Design and WordPress implementation of the <a href=\"https://tangente.io\" target=\"_blank\">Tangente.io <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
+                "img": "/items/img/tangente_tumb.jpg",
+                "category": "Dev",
+                "tags": [
+                    "xd",
+                    "wordpress"
+                ]
+            },
+            "buspas": {
+                "title": "Buspas Inc.",
+                "description": "Design and WordPress implementation of the <a href=\"https://buspas.com\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
+                "img": "/items/img/buspas.jpg",
+                "category": "Dev",
+                "tags": [
+                    "xd",
+                    "wordpress"
+                ]
+            },
+            "bg_1": {
+                "title": "Bus shelter",
+                "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bg_1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_2": {
+                "description": "Tranzito is going to Florida",
+                "img": "/items/img/bg_2.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "bg_3": {
+                "title": "Bus shelter",
+                "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bg_3.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_4": {
+                "title": "Bus shelter",
+                "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bg_4.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_5": {
+                "title": "Bus shelter",
+                "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bg_5.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_6": {
+                "img": "/items/img/bg_6.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_7": {
+                "img": "/items/img/bg_7.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_8": {
+                "img": "/items/img/bg_8.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_9": {
+                "img": "/items/img/bg_9.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_10": {
+                "img": "/items/img/bg_10.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_11": {
+                "img": "/items/img/bg_11.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_12": {
+                "img": "/items/img/bg_12.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_13": {
+                "img": "/items/img/bg_13.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_14": {
+                "img": "/items/img/bg_14.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_15": {
+                "img": "/items/img/bg_15.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_16": {
+                "img": "/items/img/bg_16.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bg_17": {
+                "img": "/items/img/bg_17.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "box1": {
+                "img": "/items/img/box1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bus_shelter_1": {
+                "title": "Bus shelter",
+                "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bus_shelter_1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "bus_shelter_2": {
+                "title": "Bus shelter",
+                "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
+                "img": "/items/img/bus_shelter_2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "chair": {
+                "img": "/items/img/chair.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "chair2": {
+                "img": "/items/img/chair2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "food_app": {
+                "description": "Food app",
+                "img": "/items/img/food_app.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop"
+                ]
+            },
+            "chess_app": {
+                "img": "/items/img/chess_app.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "doomCrate-2": {
+                "img": "/items/img/doomCrate-2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "playRoom2": {
+                "description": "Mobile game design, Playroom",
+                "img": "/items/img/playRoom2.jpg",
+                "category": "Design",
+                "tags": [
+                    "blender",
+                    "photoshop"
+                ]
+            },
+            "FinalReward2": {
+                "description": "Mobile game design, Final reward screen",
+                "img": "/items/img/FinalReward2.jpg",
+                "category": "Design",
+                "tags": [
+                    "blender",
+                    "photoshop"
+                ]
+            },
+            "fitness_1": {
+                "title": "Fitness equipment",
+                "description": "A concept for fitness equipment with an electromagnetic load. Adjustable angle and two-way load for training multiple body parts simultaneously.",
+                "img": "/items/img/fitness_1.gif",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "fitness_2": {
+                "title": "Fitness equipment",
+                "description": "A concept for fitness equipment with an electromagnetic load. Adjustable angle and two-way load for training multiple body parts simultaneously.",
+                "img": "/items/img/fitness_2.gif",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "fitness_3": {
+                "title": "Fitness equipment",
+                "description": "A concept for fitness equipment with an electromagnetic load. Adjustable angle and two-way load for training multiple body parts simultaneously.",
+                "img": "/items/img/fitness_3.gif",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "fitness_4": {
+                "title": "Fitness equipment",
+                "description": "A concept for fitness equipment with an electromagnetic load. Adjustable angle and two-way load for training multiple body parts simultaneously.",
+                "img": "/items/img/fitness_4.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "fitness_5": {
+                "title": "Fitness equipment",
+                "description": "A concept for fitness equipment with an electromagnetic load. Adjustable angle and two-way load for training multiple body parts simultaneously.",
+                "img": "/items/img/fitness_5.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "iphone22": {
+                "title": "Buspas mobile app",
+                "description": "Design for the <a href=\"https://buspas.com/\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
+                "img": "/items/img/iphone22.jpg",
+                "category": "Design",
+                "tags": [
+                    "illustrator"
+                ]
+            },
+            "isr_catalog-1": {
+                "img": "/items/img/isr_catalog-1.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop"
+                ]
+            },
+            "mobic1": {
+                "img": "/items/img/mobic1.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop"
+                ]
+            },
+            "mobile_5": {
+                "img": "/items/img/mobile_5.jpg",
+                "category": "Design",
+                "tags": [
+                    "illustrator"
+                ]
+            },
+            "mobile_8": {
+                "img": "/items/img/mobile_8.jpg",
+                "category": "Design",
+                "tags": [
+                    "illustrator"
+                ]
+            },
+            "montreal_bus_shelter_1": {
+                "img": "/items/img/montreal_bus_shelter_1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "montreal_bus_shelter_2": {
+                "img": "/items/img/montreal_bus_shelter_2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "new5": {
+                "img": "/items/img/new5.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "phone4": {
+                "img": "/items/img/phone4.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "phone5": {
+                "img": "/items/img/phone5.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "q1-1": {
+                "img": "/items/img/q1-1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "q1-3": {
+                "img": "/items/img/q1-3.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "q1-4": {
+                "img": "/items/img/q1-4.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "render_13": {
+                "img": "/items/img/render_13.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "render_helmet-2": {
+                "img": "/items/img/render_helmet-2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "riffle_1": {
+                "img": "/items/img/riffle_1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "riffle_2": {
+                "img": "/items/img/riffle_2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "school3d_1": {
+                "img": "/items/img/school3d_1.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_7": {
+                "img": "/items/img/school3d_7.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "school3d_11": {
+                "img": "/items/img/school3d_11.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_12": {
+                "img": "/items/img/school3d_12.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_13": {
+                "img": "/items/img/school3d_13.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_14": {
+                "img": "/items/img/school3d_14.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_15": {
+                "img": "/items/img/school3d_15.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "school3d_16": {
+                "img": "/items/img/school3d_16.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "school3d_18": {
+                "img": "/items/img/school3d_18.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "school3d_19": {
+                "img": "/items/img/school3d_19.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "sdfg456456": {
+                "img": "/items/img/sdfg456456.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "sdfgsdf": {
+                "img": "/items/img/sdfgsdf.jpg",
+                "category": "3D",
+                "tags": [
+                    "solidworks"
+                ]
+            },
+            "stm1": {
+                "img": "/items/img/stm1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "stm2": {
+                "img": "/items/img/stm2.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            },
+            "tangente": {
+                "img": "/items/img/tangente.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop"
+                ]
+            },
+            "tangenteBack": {
+                "title": "Trifold brochures",
+                "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
+                "img": "/items/img/tangenteBack.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop",
+                    "illustrator"
+                ]
+            },
+            "tangenteFront": {
+                "title": "Trifold brochures",
+                "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
+                "img": "/items/img/tangenteFront.jpg",
+                "category": "Design",
+                "tags": [
+                    "photoshop",
+                    "illustrator"
+                ]
+            },
+            "tire1": {
+                "img": "/items/img/tire1.jpg",
+                "category": "3D",
+                "tags": [
+                    "blender"
+                ]
+            }
+        }
+    },
+    "fr": {
+        "back": "Retour",
+        "send": "Envoyer",
+        "cancel": "Annuler",
+        "feedback": "Contact",
+        "feedbackPopupText": "Écrivez-moi quelque chose",
+        "feedbackSent": "Merci, votre message a été envoyé !",
+        "email": "Courriel",
+        "text": "Message",
+        "save": "Enregistrer",
+        "filteredBy": "filtré par",
+        "title": "Portfolio",
+        "jobTitle": "Développeur full-stack",
+        "location": "Montréal",
+        "description": "Je crée des applications web, des extensions de navigateur et des sites avec Vue, Node.js, Electron et PHP, et je les conçois aussi, de l&apos;UI/UX au graphisme et à la 3D.",
+        "meta_description": "Nik Atanasov, développeur full-stack à Montréal (Vue, Node.js, Electron, PHP), avec une expérience en UI/UX, design graphique et 3D. Applications web, design et modélisation 3D.",
+        "meta_keywords": "Nik Atanasov, développeur full-stack, Montréal, Vue, Node.js, Electron, PHP, UI/UX, 3D, portfolio",
+        "items": {
+            "oceanchat": {
+                "description": "OceanChat est un widget de clavardage en direct léger (~5 Ko) pour sites web : de vraies personnes, pas de robots. Les visiteurs se connectent avec leur courriel, donc les conversations ne disparaissent pas, et un seul widget fonctionne sur un nombre illimité de sites, chaque conversation étant identifiée par son site d&apos;origine. Il inclut des alertes par courriel hors ligne, des notifications sur ordinateur et téléphone, la saisie vocale, des appels vidéo avec partage d&apos;écran, ainsi que des thèmes et des langues personnalisés. Il s&apos;installe avec une seule ligne de code sur n&apos;importe quel site, y compris WordPress, Shopify et Wix.<br><br>Vous pouvez l&apos;essayer ici même, c&apos;est le clavardage de cette page 😉<br><br><a href=\"https://chat.oceandiv.com\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "euroservice": {
+                "description": "Euroservice.ca est le site web d&apos;une entreprise montréalaise de réparation d&apos;électroménagers. Il présente ses services d&apos;installation, de diagnostic et d&apos;entretien, ainsi que les marques dans lesquelles elle se spécialise.<br><br><a href=\"https://euroservice.ca/fr\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "francizacion": {
+                "title": "Extension de navigateur",
+                "description": "Francizacion est une extension de navigateur pour apprendre le français à partir des pages que vous lisez déjà et des séries que vous regardez déjà. Survolez un mot pour le mettre en évidence, cliquez dessus, et sa traduction s&apos;ouvre juste à côté, avec une voix native pour l&apos;entendre prononcé. Maintenez Maj enfoncée pour traduire toute la phrase. Elle fonctionne aussi avec les sous-titres de Netflix et YouTube : la vidéo se met en pause et la traduction s&apos;affiche au-dessus des sous-titres. Chaque mot cliqué est enregistré dans votre propre dictionnaire, dans le panneau latéral, à côté d&apos;une liste intégrée des 1 600 mots français les plus utilisés. Les mots courants sont traduits instantanément hors ligne, sans compte, sans publicité ni pistage. Fonctionne dans Chrome, Edge et Firefox."
+            },
+            "interlan-bg": {
+                "description": "Interlan est un fournisseur régional d&apos;Internet par fibre optique offrant des connexions GPON rapides. Le site présente plusieurs forfaits Internet résidentiels et des services supplémentaires comme l&apos;installation de caméras de surveillance. Il met aussi en avant sa zone de couverture et ses coordonnées.<br><br><a href=\"https://interlan.bg/en\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "morse": {
+                "title": "Application Morse",
+                "description": "Un utilitaire léger pour convertir le code Morse en texte et le texte en code Morse. Il offre l&apos;authentification, la détection automatique de l&apos;alphabet et le chiffrement de bout en bout pour des communications sécurisées. L&apos;application permet aussi de personnaliser la sortie sonore pour créer une signature de transmission radio distinctive. Avec une interface neumorphique épurée et personnalisable, elle fonctionne sans problème dans tout navigateur moderne.<br><br><a href=\"https://portfolio.metatronprime.com/__dev__/morse\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "listbinder_app": {
+                "description": "Plateforme de marketing d&apos;affiliation avec une page optimisée pour le référencement pour chaque article. Ouverte à tous, elle permet de créer des collections et d&apos;y ajouter des articles avec vos liens de produits affiliés. Les visiteurs peuvent commenter et noter les articles.<br><br><a href=\"https://listbinder.com\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bookmarks_app": {
+                "description": "Plateforme infonuagique sophistiquée pour conserver vos favoris et vos notes. Accédez à votre contenu de n&apos;importe où et importez facilement les favoris de votre navigateur dans le nuage. Profitez d&apos;aperçus riches en métadonnées, d&apos;une catégorisation et d&apos;un étiquetage automatiques. Une recherche puissante vous aide à trouver exactement ce dont vous avez besoin.<br><br><a href=\"https://dev.buukmarks.com\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "ordercontrol": {
+                "description": "J&apos;ai créé un ERP gratuit qui offre de nombreuses fonctionnalités pour gérer votre entreprise.<br><br>J&apos;ai vu à quel point ces produits coûtent cher, alors j&apos;ai fait quelque chose d&apos;entièrement gratuit. Les fonctionnalités principales comprennent la gestion des tâches, un inventaire qui compte les articles selon les tâches en cours et vous avertit quand un article est en rupture de stock, la gestion des employés avec des statistiques d&apos;efficacité et les vacances, l&apos;inventaire des outils et des machines, et bien plus. Il existe aussi une application mobile.<br><br>Vous pouvez l&apos;utiliser <a href=\"https://ordercontrol.ca\" target=\"_blank\">ici <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "innasJournals": {
+                "description": "InnasJournals.com est une boutique en ligne qui propose des agendas, des carnets et des journaux conçus pour aider les gens à organiser leur vie, suivre leurs objectifs et prendre de bonnes habitudes.<br><br><a href=\"https://innasjournals.com\" target=\"_blank\">Voir le site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "pong": {
+                "title": "Jeu Pong",
+                "description": "C&apos;est juste un petit jeu pour passer le temps : on joue avec la souris en la déplaçant de haut en bas sur l&apos;écran noir. <br><br><a href=\"https://nka212bg.github.io/pong-game-javascript\" target=\"_blank\">jouer <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/pong-game-javascript\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "2048_tumb": {
+                "title": "Jeu 2048",
+                "description": "J&apos;ai fait ce jeu comme exercice pour une entrevue d&apos;embauche. Si vous vous demandez si j&apos;ai eu le poste... non, mais j&apos;ai maintenant ce jeu à montrer. <br><br><a href=\"https://nka212bg.github.io/2048/demo\" target=\"_blank\">jouer <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/2048\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "blackjack_tumb": {
+                "title": "Jeu de blackjack",
+                "description": "Ce jeu était un projet scolaire. Je n&apos;y ai pas touché depuis.<br><br><a href=\"https://nka212bg.github.io/black-jack-Javascript-game\" target=\"_blank\">jouer <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/black-jack-Javascript-game\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><br>Petite anecdote : je ne savais pas jouer au blackjack avant ça, maintenant je me débrouille plutôt bien. Avec beaucoup de pratique, on commence à voir les tendances 😂"
+            },
+            "lorem3": {
+                "description": "Un générateur de texte absurde qui assemble de vrais mots en un texte réaliste, dans plusieurs langues et alphabets. Le site est <a href=\"https://lorem3.com\" target=\"_blank\">ici <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "isr_tumb": {
+                "description": "Design et intégration WordPress du site web <a href=\"https://isrtransit.com\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "tangente_tumb": {
+                "description": "Design et intégration WordPress du site web <a href=\"https://tangente.io\" target=\"_blank\">Tangente.io <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "buspas": {
+                "description": "Design et intégration WordPress du site web <a href=\"https://buspas.com\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bg_1": {
+                "title": "Abribus",
+                "description": "Affichage numérique en temps réel pour abribus, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bg_2": {
+                "description": "Tranzito part en Floride"
+            },
+            "bg_3": {
+                "title": "Abribus",
+                "description": "Affichage numérique en temps réel pour abribus, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bg_4": {
+                "title": "Abribus",
+                "description": "Affichage numérique en temps réel pour abribus, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bg_5": {
+                "title": "Abribus",
+                "description": "Affichage numérique en temps réel pour abribus, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bus_shelter_1": {
+                "title": "Abribus",
+                "description": "Afficheurs d&apos;information pour les abribus de San Francisco, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "bus_shelter_2": {
+                "title": "Abribus",
+                "description": "Afficheurs d&apos;information pour les abribus de San Francisco, un projet pour <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "food_app": {
+                "description": "Application culinaire"
+            },
+            "playRoom2": {
+                "description": "Design de jeu mobile, écran Playroom"
+            },
+            "FinalReward2": {
+                "description": "Design de jeu mobile, écran de récompense finale"
+            },
+            "fitness_1": {
+                "title": "Appareil d&apos;entraînement",
+                "description": "Un concept d&apos;appareil d&apos;entraînement à charge électromagnétique. Angle réglable et charge bidirectionnelle pour entraîner plusieurs parties du corps simultanément."
+            },
+            "fitness_2": {
+                "title": "Appareil d&apos;entraînement",
+                "description": "Un concept d&apos;appareil d&apos;entraînement à charge électromagnétique. Angle réglable et charge bidirectionnelle pour entraîner plusieurs parties du corps simultanément."
+            },
+            "fitness_3": {
+                "title": "Appareil d&apos;entraînement",
+                "description": "Un concept d&apos;appareil d&apos;entraînement à charge électromagnétique. Angle réglable et charge bidirectionnelle pour entraîner plusieurs parties du corps simultanément."
+            },
+            "fitness_4": {
+                "title": "Appareil d&apos;entraînement",
+                "description": "Un concept d&apos;appareil d&apos;entraînement à charge électromagnétique. Angle réglable et charge bidirectionnelle pour entraîner plusieurs parties du corps simultanément."
+            },
+            "fitness_5": {
+                "title": "Appareil d&apos;entraînement",
+                "description": "Un concept d&apos;appareil d&apos;entraînement à charge électromagnétique. Angle réglable et charge bidirectionnelle pour entraîner plusieurs parties du corps simultanément."
+            },
+            "iphone22": {
+                "title": "Application mobile Buspas",
+                "description": "Design de l&apos;application mobile <a href=\"https://buspas.com/\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "tangenteBack": {
+                "title": "Dépliants à trois volets",
+                "description": "Dépliants sur l&apos;application mobile de <a href=\"https://tangente.io\" target=\"_blank\">Tangente <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            },
+            "tangenteFront": {
+                "title": "Dépliants à trois volets",
+                "description": "Dépliants sur l&apos;application mobile de <a href=\"https://tangente.io\" target=\"_blank\">Tangente <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>"
+            }
+        }
+    }
+}
