@@ -9,32 +9,44 @@ require 'components/headerMenu.php';
         <img src="/img/avatar.png" alt="Nik Atanasov logo" style="width: clamp(100px, 20vmin, 160px); height: clamp(100px, 20vmin, 160px); object-fit: contain">
         <div>
             <h1 style="font-family: var(--font-family); font-size: clamp(1rem, 7vmin, 2rem); font-weight: 100; --mb: 0.3rem"><?= $t['myName'] ?> – <?= $t['jobTitle'] ?></h1>
-            <div style="font-size: clamp(0.85rem, 3vmin, 1rem); font-weight: 100; text-shadow: 0 4px 4px black"><?= $t['description'] ?? '' ?></div>
+            <p style="max-width: 640px; --mx: auto; font-size: clamp(0.85rem, 3vmin, 1rem); font-weight: 100; text-shadow: 0 4px 4px black"><?= $t['description'] ?></p>
         </div>
     </section>
 
     <!-- ITEMS -->
     <section style="position: relative; --px: max(5%, 1rem); --pt: 2.5rem; --pb: 4rem">
-        <button v-if="filterTag" type="button" @click="filterBy(null)" style="position: absolute; top: 0; display: flex; align-items: center; gap: 0.5rem; background: none; padding: 0; color: white; font-size: 12px">
-            <lib-iconify :icon="tags[filterTag].icon" :color="tags[filterTag].color" size="14px"></lib-iconify>
-            filtered by {{ filterTag }} <span style="font-size: 18px; font-weight: 300">&times;</span>
-        </button>
+        <!-- <template>: a bound <lib-iconify> parsed straight into the page would load its default icon before petite-vue sets :icon -->
+        <template v-if="filterTag">
+            <button type="button" @click="filterBy(null)" style="position: absolute; top: 0; display: flex; align-items: center; gap: 0.5rem; background: none; padding: 0; color: white; font-size: 12px">
+                <lib-iconify :icon="tags[filterTag].icon" :color="tags[filterTag].color" size="14px"></lib-iconify>
+                <?= $t['filteredBy'] ?> {{ filterTag }} <span style="font-size: 18px; font-weight: 300">&times;</span>
+            </button>
+        </template>
 
+        <!-- rendered here (not v-for) so crawlers see the projects; petite-vue only adds the filter and the clicks -->
         <lib-masonry gap="20" min-width="340">
-            <div v-for="(item, i) in filtered" :key="item.img" style="position: relative; overflow: hidden; border-radius: 10px; background: #232527; box-shadow: 0 7px 16px rgb(0 0 0 / 25%); padding: 4px;">
-                <img :src="item.img" :alt="item.title || item.category" loading="lazy" @click="openItem(i)" style="display: block; width: 100%; min-height: 200px; cursor: pointer">
+            <?php foreach ($items as $i => $item): ?>
+                <article v-show="matches(items[<?= $i ?>])" style="position: relative; overflow: hidden; border-radius: 10px; background: #232527; box-shadow: 0 7px 16px rgb(0 0 0 / 25%); padding: 4px;">
+                    <img src="<?= $item['img'] ?>" alt="<?= htmlspecialchars(strip_tags($item['title'] ?? $item['category']), ENT_QUOTES, 'UTF-8', false) ?>" loading="lazy" @click="openItem(<?= $i ?>)" style="display: block; width: 100%; min-height: 200px; cursor: pointer">
 
-                <div v-if="item.title || item.description || item.category || item.tags" style="display: grid; gap: 0.8rem; --pa: 0.8rem" :style="item.title || item.description ? {} : { position: 'absolute', bottom: 0, insetInline: 0 }">
-                    <div v-if="item.title" v-html="item.title" style="font-size: 1.1rem; font-weight: bold; color: var(--gray-80)"></div>
-                    <div v-if="item.description" v-html="item.description" style="font-size: 0.8rem; line-height: 1.2rem; color: var(--gray-60)"></div>
-                    <div style="display: flex; align-items: center; justify-content: space-between">
-                        <span v-if="item.category" @click="filterBy(item.category)" style="font-size: 1.1rem; font-weight: 100; color: white; text-shadow: 0 2px 3px black; cursor: pointer">{{ item.category }}</span>
-                        <div style="display: flex; gap: 0.3rem; margin-left: auto">
-                            <span v-for="tag in item.tags || []" class="tag" :title="tag" @click="filterBy(tag)"><lib-iconify :icon="tags[tag].icon" :color="tags[tag].color" size="16px"></lib-iconify></span>
+                    <div style="display: grid; gap: 0.8rem; --pa: 0.8rem<?= empty($item['title']) && empty($item['description']) ? '; position: absolute; bottom: 0; inset-inline: 0' : '' ?>">
+                        <?php if (!empty($item['title'])): ?>
+                            <h2 style="font-size: 1.1rem; color: var(--gray-80)"><?= $item['title'] ?></h2>
+                        <?php endif ?>
+                        <?php if (!empty($item['description'])): ?>
+                            <p style="font-size: 0.8rem; line-height: 1.2rem; color: var(--gray-60)"><?= $item['description'] ?></p>
+                        <?php endif ?>
+                        <div style="display: flex; align-items: center; justify-content: space-between">
+                            <span @click="filterBy('<?= $item['category'] ?>')" style="font-size: 1.1rem; font-weight: 100; color: white; text-shadow: 0 2px 3px black; cursor: pointer"><?= $item['category'] ?></span>
+                            <div style="display: flex; gap: 0.3rem; margin-left: auto">
+                                <?php foreach ($item['tags'] ?? [] as $tag): ?>
+                                    <span class="tag" title="<?= $tag ?>" @click="filterBy('<?= $tag ?>')"><lib-iconify icon="<?= $tags[$tag]['icon'] ?>" color="<?= $tags[$tag]['color'] ?>" size="16px"></lib-iconify></span>
+                                <?php endforeach ?>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
+                </article>
+            <?php endforeach ?>
         </lib-masonry>
     </section>
 
@@ -47,7 +59,9 @@ require 'components/headerMenu.php';
                 <div v-if="selected.title || selected.category" v-html="[selected.title, selected.category].filter(Boolean).join(' | ')" style="font-size: 1.1rem; font-weight: bold; color: var(--gray-90)"></div>
                 <div v-if="selected.description" v-html="selected.description" style="max-width: 800px; font-size: 0.8rem; color: var(--gray-95)"></div>
                 <div style="display: flex; gap: 0.3rem">
-                    <span v-for="tag in selected.tags || []" class="tag" :title="tag" style="background: rgb(64 64 64 / 72%); cursor: default"><lib-iconify :icon="tags[tag].icon" :color="tags[tag].color" size="18px"></lib-iconify></span>
+                    <template v-for="tag in selected.tags || []">
+                        <span class="tag" :title="tag" style="background: rgb(64 64 64 / 72%); cursor: default"><lib-iconify :icon="tags[tag].icon" :color="tags[tag].color" size="18px"></lib-iconify></span>
+                    </template>
                 </div>
             </div>
 

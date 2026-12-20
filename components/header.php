@@ -2,19 +2,26 @@
 $netProtocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http";
 $i18n = require "utils/locale/index.php";
 $t = $i18n["language"];
-$pageTitle = (isset($meta_title) ? $meta_title : $t['myName']) . " | " . $t['title'];
+$pageTitle = ($meta_title ?? "$t[myName] – $t[jobTitle], $t[location]") . " | " . $t['title'];
 $siteUrl = 'https://portfolio.metatronprime.com';
-$socialImg = "$siteUrl/" . ($meta_social_img ?? 'items/img/bg_1.jpg');
+$socialImg = "$siteUrl/" . ($meta_social_img ?? 'img/social.jpg');
 
 // SEO: one clean URL per language ("/" = en, "/?t=fr" = fr)
 $path = strtok($_SERVER['REQUEST_URI'], '?');
 $langUrl = fn($l) => $siteUrl . $path . ($l == 'en' ? '' : "?t=$l");
 $canonical = $langUrl($i18n["selectedLanguage"]);
 
-// JSON-LD: projects = titled Dev items from items.json
+// the portfolio: index.php renders the cards from these, AppStore() gets them for the filter and the viewer
+// an item's "fr": { "title", "description" } replaces its English text on the French page (missing ones stay English)
+$items = array_map(
+    fn($item) => array_diff_key(array_merge($item, $item[$i18n["selectedLanguage"]] ?? []), array_flip($i18n["availableLanguages"])),
+    json_decode(file_get_contents(__DIR__ . '/../items/items.json'), true)
+);
+$tags = json_decode(file_get_contents(__DIR__ . '/../items/common.json'), true)['tags'];
+
+// JSON-LD: projects = titled Dev items
 $projects = [];
-$itemsJson = file_get_contents(__DIR__ . '/../items/items.json');
-foreach (json_decode($itemsJson, true) as $item) {
+foreach ($items as $item) {
     if (($item['category'] ?? '') != 'Dev' || empty($item['title'])) continue;
     preg_match('/href="([^"]+)"/', $item['description'] ?? '', $link);
     $projects[] = array_filter([
@@ -129,18 +136,18 @@ $jsonLd = [
     <script>
         function AppStore() {
             return {
-                items: <?= $itemsJson ?>,
-                tags: <?= file_get_contents(__DIR__ . '/../items/common.json') ?>.tags,
+                items: <?= json_encode($items, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>,
+                tags: <?= json_encode($tags, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?>,
                 filterTag: null,
                 selectedIndex: 0,
                 loading: false,
 
-                get filtered() {
-                    return this.items.filter(e => !this.filterTag || e.category == this.filterTag || e.tags?.includes(this.filterTag));
+                get selected() {
+                    return this.items[this.selectedIndex];
                 },
 
-                get selected() {
-                    return this.filtered[this.selectedIndex];
+                matches(item) {
+                    return !this.filterTag || item.category == this.filterTag || item.tags?.includes(this.filterTag);
                 },
 
                 filterBy(tag) {
@@ -153,9 +160,12 @@ $jsonLd = [
                     this.$refs.itemDialog.showModal();
                 },
 
+                // the next / previous item the filter shows
                 changeItem(n) {
-                    const length = this.filtered.length;
-                    this.selectedIndex = (this.selectedIndex + n + length) % length;
+                    let i = this.selectedIndex;
+                    do i = (i + n + this.items.length) % this.items.length;
+                    while (!this.matches(this.items[i]));
+                    this.selectedIndex = i;
                 },
 
                 // resolves to 'success' or an error message
