@@ -3,95 +3,60 @@ require 'components/header.php';
 require 'components/headerMenu.php';
 ?>
 
-<div class="home" v-cloak v-scope='{ 
-    items: <?= file_get_contents("items/items.json") ?>,
-    common: <?= file_get_contents("items/common.json") ?>,
-    selectedItem: null,
-    selectedItemIndex: null,
-    filterTag : null,
-    filterBy(val){
-        const items = JSON.parse(JSON.stringify(this.items));
-        items.forEach(e => val && !e.tags?.includes(val) && e.category != val ? (e.hide = true) : delete e.hide);
-        this.items = items;
-        this.filterTag = val;
-        window.scrollTo(0, 350);
-    }, 
-    changeItem(n){
-        this.selectedItemIndex = this.selectedItemIndex + n;
-        this.selectedItemIndex >= this.items.length && (this.selectedItemIndex = 0);
-        this.selectedItemIndex < 0 && (this.selectedItemIndex = this.items.length - 1);
-        this.selectedItem = this.items[this.selectedItemIndex];
-    }
-}'>
-
-
-
-    <div class="home-hero">
-        <img src="/img/avatar.png" alt="Nik Atanasov logo">
-        <div class="home-hero-text">
-            <h1 class="hero-title"><?= $t['myName'] ?> – <?= $t['jobTitle'] ?></h1>
-            <div class="hero-description" v-html="`<?= $t['description'] ?? '' ?>`"></div>
+<main>
+    <!-- HERO -->
+    <section style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; min-height: calc(100svh - 300px); padding-inline: 7%; text-align: center">
+        <img src="/img/avatar.png" alt="Nik Atanasov logo" style="width: clamp(100px, 20vmin, 160px); height: clamp(100px, 20vmin, 160px); object-fit: contain">
+        <div>
+            <h1 style="font-family: var(--font-family); font-size: clamp(1rem, 7vmin, 2rem); font-weight: 100; --mb: 0.3rem"><?= $t['myName'] ?> – <?= $t['jobTitle'] ?></h1>
+            <div style="font-size: clamp(0.85rem, 3vmin, 1rem); font-weight: 100; text-shadow: 0 4px 4px black"><?= $t['description'] ?? '' ?></div>
         </div>
-    </div>
-
-
+    </section>
 
     <!-- ITEMS -->
-    <div class="home-portfolio">
-        <div v-if="filterTag" class="flex-center smaller--font-size link text--white" style="position: absolute; top: 0" @click="filterBy(null)"><span :style="{color: common.tags[filterTag].color, fontFamily: 'var(--font-logos)' }" class="small--font-size mr-05">{{common.tags[filterTag].icon}}</span> filtered by {{filterTag}} <span class="big--font-size ml-025 light">&times;</span></div>
-        <div v-for="(item, i) in items" :key="i" v-show="!item.hide" class="portfolio-item">
+    <section style="position: relative; --px: max(5%, 1rem); --pt: 2.5rem; --pb: 4rem">
+        <button v-if="filterTag" type="button" @click="filterBy(null)" style="position: absolute; top: 0; display: flex; align-items: center; gap: 0.5rem; background: none; padding: 0; color: white; font-size: 12px">
+            <lib-iconify :icon="tags[filterTag].icon" :color="tags[filterTag].color" size="14px"></lib-iconify>
+            filtered by {{ filterTag }} <span style="font-size: 18px; font-weight: 300">&times;</span>
+        </button>
 
-            <img :src="item.img" class="img" :alt="item.title || item.category" loading="lazy" @click="selectedItem = item, selectedItemIndex = i, document.querySelector('html').classList.add('hide-scroll')">
+        <lib-masonry gap="20" min-width="340">
+            <div v-for="(item, i) in filtered" :key="item.img" style="position: relative; overflow: hidden; border-radius: 10px; background: #232527; box-shadow: 0 7px 16px rgb(0 0 0 / 25%); padding: 4px;">
+                <img :src="item.img" :alt="item.title || item.category" loading="lazy" @click="openItem(i)" style="display: block; width: 100%; min-height: 200px; cursor: pointer">
 
-            <div v-if="item.title || item.description" class="portfolio-item-content">
-                <div v-if="item.title" class="item-title" v-html="item.title"></div>
-                <div v-if="item.description" class="item-description" v-html="item.description"></div>
-                <div v-if="item.category || (item.tags && item.tags.length)" class="item-bottom">
-                    <div v-if="item.category" class="item-category" @click="filterBy(item.category)">{{item.category}}</div>
-                    <div v-if="item.tags && item.tags.length" class="item-tags">
-                        <span v-for="(tag, t) in item.tags" :key="t" class="item-tags-tag" :title="tag" :style="{color: common.tags[tag].color}" @click="filterBy(tag)">{{common.tags[tag].icon}}</span>
-                    </div>
-                </div>
-            </div>
-            <div v-else-if="item.category || (item.tags && item.tags.length)" class="portfolio-item-content content-single">
-                <div v-if="item.category || (item.tags && item.tags.length)" class="item-bottom">
-                    <div v-if="item.category" class="item-category" @click="filterBy(item.category)">{{item.category}}</div>
-                    <div v-if="item.tags && item.tags.length" class="item-tags">
-                        <span v-for="(tag, t) in item.tags" :key="t" class="item-tags-tag" :title="tag" :style="{color: common.tags[tag].color}" @click="filterBy(tag)">{{common.tags[tag].icon}}</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <div v-if="selectedItem" class="popup-view">
-        <!-- NAVIGATION -->
-        <div class="popup-view__container__nav">
-            <div class="nav-arrow" @click="changeItem(-1)"></div>
-            <div class="nav-arrow" @click="changeItem(1)"></div>
-        </div>
-        <div class="popup-view__container popup-view__container--fullWidth">
-            <img :src="selectedItem.img" :alt="selectedItem.title || selectedItem.category">
-            <!-- TOP -->
-            <div class="popup-view__container__close" @click="selectedItem = null, document.querySelector('html').classList.remove('hide-scroll')">&times;</div>
-
-            <div class="home-popup">
-                <div class="home-popup-content">
-
-                    <div v-if="selectedItem.title || selectedItem.category" class="item-title" v-html="`${selectedItem.title || ''}${selectedItem.title && selectedItem.category ? ' | ' : ''}${selectedItem.category || ''}`"></div>
-                    <div v-if="selectedItem.description" class="item-description" v-html="selectedItem.description"></div>
-
-                    <div v-if="selectedItem.tags && selectedItem.tags.length" class="item-bottom">
-                        <div class="item-tags">
-                            <span v-for="(tag, t) in selectedItem.tags" :key="t" class="item-tags-tag" :title="tag" :style="{color: common.tags[tag].color}">{{common.tags[tag].icon}}</span>
+                <div v-if="item.title || item.description || item.category || item.tags" style="display: grid; gap: 0.8rem; --pa: 0.8rem" :style="item.title || item.description ? {} : { position: 'absolute', bottom: 0, insetInline: 0 }">
+                    <div v-if="item.title" v-html="item.title" style="font-size: 1.1rem; font-weight: bold; color: var(--gray-80)"></div>
+                    <div v-if="item.description" v-html="item.description" style="font-size: 0.8rem; line-height: 1.2rem; color: var(--gray-60)"></div>
+                    <div style="display: flex; align-items: center; justify-content: space-between">
+                        <span v-if="item.category" @click="filterBy(item.category)" style="font-size: 1.1rem; font-weight: 100; color: white; text-shadow: 0 2px 3px black; cursor: pointer">{{ item.category }}</span>
+                        <div style="display: flex; gap: 0.3rem; margin-left: auto">
+                            <span v-for="tag in item.tags || []" class="tag" :title="tag" @click="filterBy(tag)"><lib-iconify :icon="tags[tag].icon" :color="tags[tag].color" size="16px"></lib-iconify></span>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
+        </lib-masonry>
+    </section>
 
-</div>
+    <!-- ITEM VIEWER -->
+    <dialog modal ref="itemDialog" @keydown.arrow-left="changeItem(-1)" @keydown.arrow-right="changeItem(1)" aria-label="Project">
+        <div v-if="selected" style="--middle: 1; max-width: 90vw; border-radius: 12px; overflow: hidden; background: #3e3e3e; box-shadow: 0 2px 36px rgb(0 0 0 / 40%)">
+            <img :src="selected.img" :alt="selected.title || selected.category" style="display: block; max-width: 90vw; max-height: 90svh; min-height: min(500px, 90svh)">
+
+            <div style="position: absolute; inset: 0 0 auto; display: grid; gap: 1rem; --pa: 1rem; --pr: 60px; --pb: 4rem; background-image: linear-gradient(to top, transparent, rgb(0 0 0 / 0.9))">
+                <div v-if="selected.title || selected.category" v-html="[selected.title, selected.category].filter(Boolean).join(' | ')" style="font-size: 1.1rem; font-weight: bold; color: var(--gray-90)"></div>
+                <div v-if="selected.description" v-html="selected.description" style="max-width: 800px; font-size: 0.8rem; color: var(--gray-95)"></div>
+                <div style="display: flex; gap: 0.3rem">
+                    <span v-for="tag in selected.tags || []" class="tag" :title="tag" style="background: rgb(64 64 64 / 72%); cursor: default"><lib-iconify :icon="tags[tag].icon" :color="tags[tag].color" size="18px"></lib-iconify></span>
+                </div>
+            </div>
+
+            <button type="button" class="close-btn" @click="$refs.itemDialog.close()" aria-label="Close">&times;</button>
+        </div>
+
+        <button type="button" class="nav-arrow" style="left: 1.5rem" @click="changeItem(-1)" aria-label="Previous"><lib-iconify icon="tabler:chevron-left" size="1.25em" color="currentColor"></lib-iconify></button>
+        <button type="button" class="nav-arrow" style="right: 1.5rem" @click="changeItem(1)" aria-label="Next"><lib-iconify icon="tabler:chevron-right" size="1.25em" color="currentColor"></lib-iconify></button>
+    </dialog>
+</main>
 
 <?php require 'components/footer.php' ?>

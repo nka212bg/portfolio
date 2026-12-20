@@ -1,7 +1,7 @@
 [
   {
     "title": "OceanChat",
-    "description": "OceanChat is a lightweight (~5 KB) live chat widget for websites: real people, no bots. Visitors log in with email, so conversations don&apos;t disappear, and one widget works across unlimited websites, with every chat labeled by its source site. It includes offline email alerts, desktop and phone notifications, voice typing, video calls with screen sharing, and custom themes and languages. It installs with one line of code on any site, including WordPress, Shopify and Wix.<br><br>You can try it right here, it&apos;s the chat on this page 😉<br><br><a href=\"https://chat.oceandiv.com\" target=\"_blank\">Visit site </a>",
+    "description": "OceanChat is a lightweight (~5 KB) live chat widget for websites: real people, no bots. Visitors log in with email, so conversations don&apos;t disappear, and one widget works across unlimited websites, with every chat labeled by its source site. It includes offline email alerts, desktop and phone notifications, voice typing, video calls with screen sharing, and custom themes and languages. It installs with one line of code on any site, including WordPress, Shopify and Wix.<br><br>You can try it right here, it&apos;s the chat on this page 😉<br><br><a href=\"https://chat.oceandiv.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/oceanchat.jpg",
     "category": "Dev",
     "tags": [
@@ -13,7 +13,7 @@
   },
   {
     "title": "Euro Service",
-    "description": "Euroservice.ca is a service website for a Montreal appliance repair company, presenting their installation, diagnostics, and maintenance services along with the brands they specialize in.<br><br><a href=\"https://euroservice.ca/en\" target=\"_blank\">Visit site </a>",
+    "description": "Euroservice.ca is a service website for a Montreal appliance repair company, presenting their installation, diagnostics, and maintenance services along with the brands they specialize in.<br><br><a href=\"https://euroservice.ca/en\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/euroservice.jpg",
     "category": "Dev",
     "tags": [
@@ -24,8 +24,19 @@
     ]
   },
   {
+    "title": "Browser extension",
+    "description": "Francizacion is a browser extension for learning French from the pages you already read and the shows you already watch. Hover any word to highlight it, click it, and its translation opens right next to it, with a native voice to hear it pronounced. Hold Shift to translate the whole sentence. It works on Netflix and YouTube subtitles too, pausing the video and showing the translation above them. Every word you click is saved to your own dictionary in the side panel, next to a built-in list of the 1,600+ most used French words. Common words are translated instantly offline, with no account, ads or tracking. Works in Chrome, Edge and Firefox.",
+    "img": "/items/img/francizacion.jpg",
+    "category": "Dev",
+    "tags": [
+      "javascript",
+      "html",
+      "css"
+    ]
+  },
+  {
     "title": "Interlan",
-    "description": "Interlan is a regional fiber‑optic internet provider offering fast GPON connections. It lists several home internet plans and additional services like CCTV installation. The site also highlights its coverage area and contact options.<br><br><a href=\"https://interlan.bg/en\" target=\"_blank\">Visit site </a>",
+    "description": "Interlan is a regional fiber‑optic internet provider offering fast GPON connections. It lists several home internet plans and additional services like CCTV installation. The site also highlights its coverage area and contact options.<br><br><a href=\"https://interlan.bg/en\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/interlan-bg.jpg",
     "category": "Dev",
     "tags": [
@@ -37,7 +48,7 @@
   },
   {
     "title": "Morse app",
-    "description": "A lightweight utility for converting Morse code to text and text to Morse code. It has authentication, automatic alphabet detection, and end-to-end encryption for secure communication. The app also includes sound output customization to generate a distinctive radio transmission signature. With a clean, themeable neumorphic UI, it runs smoothly on any modern browser.<br><br><a href=\"https://portfolio.metatronprime.com/__dev__/morse\" target=\"_blank\">Visit site </a>",
+    "description": "A lightweight utility for converting Morse code to text and text to Morse code. It has authentication, automatic alphabet detection, and end-to-end encryption for secure communication. The app also includes sound output customization to generate a distinctive radio transmission signature. With a clean, themeable neumorphic UI, it runs smoothly on any modern browser.<br><br><a href=\"https://portfolio.metatronprime.com/__dev__/morse\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/morse.jpg",
     "category": "Dev",
     "tags": [
@@ -48,7 +59,7 @@
   },
   {
     "title": "ListBinder",
-    "description": "Affiliate marketing platform with an SEO-friendly page for every item. Open to all users, it allows you to create collections and add items with your affiliate product links. Visitors can comment on and rate items.<br><br><a href=\"https://listbinder.com\" target=\"_blank\">Visit site </a>",
+    "description": "Affiliate marketing platform with an SEO-friendly page for every item. Open to all users, it allows you to create collections and add items with your affiliate product links. Visitors can comment on and rate items.<br><br><a href=\"https://listbinder.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/listbinder_app.jpg",
     "category": "Dev",
     "tags": [
@@ -58,7 +69,7 @@
   },
   {
     "title": "Buukmarks",
-    "description": "Sophisticated cloud-based platform for storing bookmarks and notes. Access your saved content from anywhere, and easily import bookmarks from your browser to the cloud. Enjoy rich metadata previews, automatic categorization, and tagging. A powerful search helps you find exactly what you need.<br><br><a href=\"https://dev.buukmarks.com\" target=\"_blank\">Visit site </a>",
+    "description": "Sophisticated cloud-based platform for storing bookmarks and notes. Access your saved content from anywhere, and easily import bookmarks from your browser to the cloud. Enjoy rich metadata previews, automatic categorization, and tagging. A powerful search helps you find exactly what you need.<br><br><a href=\"https://dev.buukmarks.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/bookmarks_app.jpg",
     "category": "Dev",
     "tags": [
@@ -68,7 +79,7 @@
   },
   {
     "title": "Order Control",
-    "description": "I made a free ERP system that has multiple features for managing your business.<br><br>I saw how expensive these products are, so I made something absolutely free of charge. Core features include task management, storage that counts the items in it according to the current tasks and alerts you when items are out of stock, employee management with efficiency statistics and vacations, tool and machine inventory, and much more. There is a mobile app too.<br><br>You are welcome to use it <a href=\"https://ordercontrol.ca\" target=\"_blank\">here </a>",
+    "description": "I made a free ERP system that has multiple features for managing your business.<br><br>I saw how expensive these products are, so I made something absolutely free of charge. Core features include task management, storage that counts the items in it according to the current tasks and alerts you when items are out of stock, employee management with efficiency statistics and vacations, tool and machine inventory, and much more. There is a mobile app too.<br><br>You are welcome to use it <a href=\"https://ordercontrol.ca\" target=\"_blank\">here <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/ordercontrol.jpg",
     "category": "Dev",
     "tags": [
@@ -80,7 +91,7 @@
   },
   {
     "title": "Inna&apos;s Journals",
-    "description": "InnasJournals.com is an online shop offering planners, notebooks, and journals designed to help people organize their lives, track goals, and build positive habits.<br><br><a href=\"https://innasjournals.com\" target=\"_blank\">Visit site </a>",
+    "description": "InnasJournals.com is an online shop offering planners, notebooks, and journals designed to help people organize their lives, track goals, and build positive habits.<br><br><a href=\"https://innasjournals.com\" target=\"_blank\">Visit site <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/innasJournals.jpg",
     "category": "Dev",
     "tags": [
@@ -92,7 +103,7 @@
   },
   {
     "title": "Pong game",
-    "description": "It&apos;s just a small time-waster game: you play with the mouse by moving it up and down on the black screen. <br><br><a href=\"https://nka212bg.github.io/pong-game-javascript\" target=\"_blank\">play </a><br><a href=\"https://github.com/nka212bg/pong-game-javascript\" target=\"_blank\">git </a>",
+    "description": "It&apos;s just a small time-waster game: you play with the mouse by moving it up and down on the black screen. <br><br><a href=\"https://nka212bg.github.io/pong-game-javascript\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/pong-game-javascript\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/pong.jpg",
     "category": "Dev",
     "tags": [
@@ -103,7 +114,7 @@
   },
   {
     "title": "2048 game",
-    "description": "I made this game as a job interview assignment. If you are asking yourself, did I get the job... I didn&apos;t, but now I have this game that I am showing around. <br><br><a href=\"https://nka212bg.github.io/2048/demo\" target=\"_blank\">play </a><br><a href=\"https://github.com/nka212bg/2048\" target=\"_blank\">git </a>",
+    "description": "I made this game as a job interview assignment. If you are asking yourself, did I get the job... I didn&apos;t, but now I have this game that I am showing around. <br><br><a href=\"https://nka212bg.github.io/2048/demo\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/2048\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/2048_tumb.jpg",
     "category": "Dev",
     "tags": [
@@ -113,7 +124,7 @@
   },
   {
     "title": "Blackjack game",
-    "description": "This game was a project assigned to me at school. It has stayed untouched since then.<br><br><a href=\"https://nka212bg.github.io/black-jack-Javascript-game\" target=\"_blank\">play </a><br><a href=\"https://github.com/nka212bg/black-jack-Javascript-game\" target=\"_blank\">git </a><br><br>A fun fact is that I didn&apos;t know how to play Blackjack before that, now I am quite good. With a lot of practice, you start seeing the patterns 😂",
+    "description": "This game was a project assigned to me at school. It has stayed untouched since then.<br><br><a href=\"https://nka212bg.github.io/black-jack-Javascript-game\" target=\"_blank\">play <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><a href=\"https://github.com/nka212bg/black-jack-Javascript-game\" target=\"_blank\">git <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a><br><br>A fun fact is that I didn&apos;t know how to play Blackjack before that, now I am quite good. With a lot of practice, you start seeing the patterns 😂",
     "img": "/items/img/blackjack_tumb.jpg",
     "category": "Dev",
     "tags": [
@@ -124,7 +135,7 @@
   },
   {
     "title": "lorem3.com",
-    "description": "A nonsense text generator that assembles real words into realistic text in several languages and alphabets. The website is <a href=\"https://lorem3.com\" target=\"_blank\">here </a>",
+    "description": "A nonsense text generator that assembles real words into realistic text in several languages and alphabets. The website is <a href=\"https://lorem3.com\" target=\"_blank\">here <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "img": "/items/img/lorem3.jpg",
     "category": "Dev",
     "tags": [
@@ -134,7 +145,7 @@
   },
   {
     "title": "ISR Transit Inc.",
-    "description": "Design and WordPress implementation of the <a href=\"https://isrtransit.com\" target=\"_blank\">ISR Transit </a> website",
+    "description": "Design and WordPress implementation of the <a href=\"https://isrtransit.com\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
     "img": "/items/img/isr_tumb.jpg",
     "category": "Dev",
     "tags": [
@@ -144,7 +155,7 @@
   },
   {
     "title": "Tangente.io",
-    "description": "Design and WordPress implementation of the <a href=\"https://tangente.io\" target=\"_blank\">Tangente.io </a> website",
+    "description": "Design and WordPress implementation of the <a href=\"https://tangente.io\" target=\"_blank\">Tangente.io <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
     "img": "/items/img/tangente_tumb.jpg",
     "category": "Dev",
     "tags": [
@@ -154,7 +165,7 @@
   },
   {
     "title": "Buspas Inc.",
-    "description": "Design and WordPress implementation of the <a href=\"https://buspas.com\" target=\"_blank\">Buspas </a> website",
+    "description": "Design and WordPress implementation of the <a href=\"https://buspas.com\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> website",
     "img": "/items/img/buspas.jpg",
     "category": "Dev",
     "tags": [
@@ -166,7 +177,7 @@
     "img": "/items/img/bg_1.jpg",
     "category": "3D",
     "title": "Bus shelter",
-    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "tags": [
       "blender"
     ]
@@ -182,7 +193,7 @@
   {
     "img": "/items/img/bg_3.jpg",
     "title": "Bus shelter",
-    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "category": "3D",
     "tags": [
       "blender"
@@ -191,7 +202,7 @@
   {
     "img": "/items/img/bg_4.jpg",
     "title": "Bus shelter",
-    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "category": "3D",
     "tags": [
       "blender"
@@ -200,7 +211,7 @@
   {
     "img": "/items/img/bg_5.jpg",
     "title": "Bus shelter",
-    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "Digital real-time sign for bus shelters, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "category": "3D",
     "tags": [
       "blender"
@@ -301,7 +312,7 @@
     "img": "/items/img/bus_shelter_1.jpg",
     "category": "3D",
     "title": "Bus shelter",
-    "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "tags": [
       "blender"
     ]
@@ -310,7 +321,7 @@
     "img": "/items/img/bus_shelter_2.jpg",
     "category": "3D",
     "title": "Bus shelter",
-    "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit </a>",
+    "description": "San Francisco bus shelter info displays, a project for <a href=\"https://isrtransit.com/\" target=\"_blank\">ISR Transit <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a>",
     "tags": [
       "blender"
     ]
@@ -418,7 +429,7 @@
     "img": "/items/img/iphone22.jpg",
     "category": "Design",
     "title": "Buspas mobile app",
-    "description": "Design for the <a href=\"https://buspas.com/\" target=\"_blank\">Buspas </a> mobile app",
+    "description": "Design for the <a href=\"https://buspas.com/\" target=\"_blank\">Buspas <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
     "tags": [
       "illustrator"
     ]
@@ -644,7 +655,7 @@
     "img": "/items/img/tangenteBack.jpg",
     "category": "Design",
     "title": "Trifold brochures",
-    "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s </a> mobile app",
+    "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
     "tags": [
       "photoshop",
       "illustrator"
@@ -654,7 +665,7 @@
     "img": "/items/img/tangenteFront.jpg",
     "category": "Design",
     "title": "Trifold brochures",
-    "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s </a> mobile app",
+    "description": "Brochures about <a href=\"https://tangente.io\" target=\"_blank\">Tangente&apos;s <lib-iconify icon=\"tabler:external-link\" color=\"currentColor\" size=\"1em\"></lib-iconify></a> mobile app",
     "tags": [
       "photoshop",
       "illustrator"

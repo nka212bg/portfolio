@@ -13,7 +13,8 @@ $canonical = $langUrl($i18n["selectedLanguage"]);
 
 // JSON-LD: projects = titled Dev items from items.json
 $projects = [];
-foreach (json_decode(file_get_contents(__DIR__ . '/../items/items.json'), true) as $item) {
+$itemsJson = file_get_contents(__DIR__ . '/../items/items.json');
+foreach (json_decode($itemsJson, true) as $item) {
     if (($item['category'] ?? '') != 'Dev' || empty($item['title'])) continue;
     preg_match('/href="([^"]+)"/', $item['description'] ?? '', $link);
     $projects[] = array_filter([
@@ -74,7 +75,7 @@ $jsonLd = [
 ?>
 
 <!DOCTYPE html>
-<html lang="<?= $i18n["selectedLanguage"] ?>" style='background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("/items/img/bg_<?= rand(1, 8) ?>.jpg");'>
+<html lang="<?= $i18n["selectedLanguage"] ?>" class="theme-dark" style='--primary-hue: 210; background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.9)), url("/items/img/bg_<?= rand(1, 8) ?>.jpg")'>
 
 <head>
     <title><?= $pageTitle ?></title>
@@ -109,7 +110,6 @@ $jsonLd = [
 
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/fonts/fonts.css">
     <link rel="stylesheet" href="css/global.css">
 
     <!-- PWA -->
@@ -119,16 +119,63 @@ $jsonLd = [
 
 
     <!-- SCRIPTS -->
-    <!-- https://vuejsexamples.com/petite-vue-6kb-subset-of-vue-optimized-for-progressive-enhancement/  petit vue tutorial -->
-    <script src="script/petite-vue.js" defer init></script>
-
+    <!-- the lib (docs in script/lib.d.ts) mounts petite-vue on <body v-scope='AppStore()' v-cloak> -->
+    <script src="script/petite-vue.js" defer></script>
+    <script src="script/lib.js" config='{"iconsPath": "/img/icons.json"}'></script>
     <script src="script/main.js"></script>
     <script src="https://portfolio.metatronprime.com/__dev__/analitics/analitics.js" async></script>
     <script src="https://chat.oceandiv.com/chat-api/frame?id=1&dark&hue=205" async></script>
+
+    <script>
+        function AppStore() {
+            return {
+                items: <?= $itemsJson ?>,
+                tags: <?= file_get_contents(__DIR__ . '/../items/common.json') ?>.tags,
+                filterTag: null,
+                selectedIndex: 0,
+                loading: false,
+
+                get filtered() {
+                    return this.items.filter(e => !this.filterTag || e.category == this.filterTag || e.tags?.includes(this.filterTag));
+                },
+
+                get selected() {
+                    return this.filtered[this.selectedIndex];
+                },
+
+                filterBy(tag) {
+                    this.filterTag = tag;
+                    window.scrollTo(0, 350);
+                },
+
+                openItem(i) {
+                    this.selectedIndex = i;
+                    this.$refs.itemDialog.showModal();
+                },
+
+                changeItem(n) {
+                    const length = this.filtered.length;
+                    this.selectedIndex = (this.selectedIndex + n + length) % length;
+                },
+
+                // resolves to 'success' or an error message
+                async sendFeedback(form) {
+                    this.loading = true;
+                    const { email, message, website } = form.elements;
+                    const { data, error } = await $lib.request("model/userRequest?feedback", { email: email.value, text: message.value, website: website.value });
+                    this.loading = false;
+                    if (data !== "success") return alert(data || error);
+                    alert("<?= $t['feedbackSent'] ?>");
+                    form.reset();
+                    this.$refs.feedbackDialog.close();
+                },
+            };
+        }
+    </script>
 
     <!-- Schema.org JSON-LD markup -->
     <script type="application/ld+json"><?= json_encode($jsonLd, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 
 </head>
 
-<body>
+<body v-scope='AppStore()' v-cloak>

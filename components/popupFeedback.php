@@ -1,39 +1,27 @@
-<!-- POPUP FEEFBACK -->
-<div class="popup-view">
-    <div class="popup-view__container">
-        <!-- TOP -->
-        <div class="popup-view__container__close" @click="showFeedback = false, document.querySelector('html').classList.remove('hide-scroll')">&times;</div>
-        <div class="popup-view__container__top">
-            <div v-if="!loading" class="popup-view__container__top-icon"></div>
-            <div v-else class="popup-view__container__top-icon spin"></div>
+<!-- POPUP FEEDBACK -->
+<dialog modal ref="feedbackDialog" aria-label="<?= $t['feedback'] ?>">
+    <form @submit.prevent="sendFeedback($event.target)" style="--middle: 1; display: grid; gap: 1.5rem; width: min(400px, 88vw); --pa: 1.5rem; border-radius: 12px; background-color: #3e3e3e; box-shadow: 0 2px 36px rgb(0 0 0 / 40%)">
+        <button type="button" class="close-btn" @click="$refs.feedbackDialog.close()" aria-label="<?= $t['cancel'] ?>">&times;</button>
 
-            <div class="popup-view__container__top-header"><?= $t['feedback'] ?></div>
-            <div class="popup-view__container__top-text"><?= $t['feedbackPopupText'] ?></div>
+        <div style="display: grid; justify-items: center; text-align: center">
+            <lib-iconify v-if="!loading" icon="tabler:message-circle" size="7rem" color="var(--secondary)" style="--float: 1"></lib-iconify>
+            <lib-iconify v-else icon="tabler:loader-2" size="7rem" color="var(--secondary)" style="--spin: 1s"></lib-iconify>
+            <h2 style="font-family: var(--font-family); font-size: 2.1rem; font-weight: 100"><?= $t['feedback'] ?></h2>
+            <p style="font-size: 0.8rem; font-weight: 100; color: var(--gray-60)"><?= $t['feedbackPopupText'] ?></p>
         </div>
 
-        <!-- BOTTOM -->
-        <form @submit.prevent="loading = true, $n.feedback($refs.emailInput.value, $refs.feedbackText.value, $refs.website.value).then(r => {
-            loading = false;
-            if (r !== 'success') return alert(r);
-            alert('<?= $t['feedbackSent'] ?>');
-            showFeedback = false, document.querySelector('html').classList.remove('hide-scroll');
-        })" class="popup-view__container__bottom">
-            <!-- honeypot: hidden from people, bots fill it in -->
-            <input type="text" ref="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px">
-            <fieldset class="bottom-fieldset">
-                <legend></legend>
-                <input type="email" placeholder="<?= $t['email'] ?>..." ref="emailInput" value="<?= $subscribed ?? '' ?>" required <?= empty($subscribed) ? 'autofocus' : '' ?>>
-            </fieldset>
+        <!-- honeypot: hidden from people, bots fill it in -->
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px">
+        <label placeholder="<?= $t['email'] ?>...">
+            <input type="email" name="email" placeholder="<?= $t['email'] ?>..." required autofocus>
+        </label>
+        <label placeholder="<?= $t['text'] ?>...">
+            <textarea name="message" placeholder="<?= $t['text'] ?>..." required style="--auto-grow: 1"></textarea>
+        </label>
 
-            <fieldset class="bottom-fieldset">
-                <legend></legend>
-                <textarea placeholder="<?= $t['text'] ?>..." required ref="feedbackText" <?= empty($subscribed) ? '' : 'autofocus' ?>></textarea>
-            </fieldset>
-            <div class="bottom-buttons">
-                <button class="button button--download" style="min-width: 100px"><?= $t['send'] ?></button>
-                <div class="button button" style="min-width: 100px" @click="showFeedback = false, document.querySelector('html').classList.remove('hide-scroll')"><?= $t['cancel'] ?></div>
-            </div>
-        </form>
-        <!-- <a href="privacy" target="_blank" class="popup-view__container__outer-content text--primary-2 text-center smaller--font-size link pt-1"><?= $t['privacyLinkText'] ?? '' ?></a> -->
-    </div>
-</div>
+        <div style="display: flex; justify-content: flex-end; gap: 10px">
+            <button style="min-width: 100px; background-color: var(--primary)" :disabled="loading"><?= $t['send'] ?></button>
+            <button type="button" style="min-width: 100px" @click="$refs.feedbackDialog.close()"><?= $t['cancel'] ?></button>
+        </div>
+    </form>
+</dialog>
